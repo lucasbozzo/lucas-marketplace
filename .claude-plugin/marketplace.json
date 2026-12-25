@@ -1,0 +1,20 @@
+{
+  "name": "lucas-marketplace",
+  "owner": {
+    "name": "Lucas"
+  },
+  "metadata": {
+    "description": "Personal Claude / Claude Code plugins, organized by topic. Starts with skills; will grow to agents, hooks, and MCP servers.",
+    "version": "0.1.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "authoring",
+      "source": "./plugins/authoring",
+      "description": "Skills for authoring Claude Code extensions: skills, plugins, and marketplace entries.",
+      "category": "development",
+      "tags": ["skills", "plugins", "authoring"]
+    }
+  ]
+}

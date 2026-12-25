@@ -1,0 +1,11 @@
+# https://lefthook.dev/configuration/
+commit-msg:
+  commands:
+    commitlint:
+      run: npx --no -- commitlint --edit {1}
+
+pre-commit:
+  commands:
+    validate:
+      glob: "{.claude-plugin/**,plugins/**,templates/**}"
+      run: claude plugin validate . --strict

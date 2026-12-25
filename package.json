@@ -1,0 +1,15 @@
+{
+  "name": "lucas-marketplace-tooling",
+  "private": true,
+  "type": "module",
+  "description": "Dev tooling only (commit linting, git hooks). Not part of the published marketplace.",
+  "scripts": {
+    "validate": "claude plugin validate . --strict",
+    "prepare": "lefthook install"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "lefthook": "^2.3.3"
+  }
+}
