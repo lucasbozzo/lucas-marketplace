@@ -5,7 +5,7 @@ Personal plugin marketplace for Claude and Claude Code. Plugins are grouped by t
 ## Install
 
 ```bash
-claude plugin marketplace add <github-user>/lucas-marketplace   # or a local path
+claude plugin marketplace add lucasbozzo/lucas-marketplace   # or a local path
 claude plugin install authoring@lucas-marketplace
 ```
 
