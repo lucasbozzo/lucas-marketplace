@@ -1,7 +1,13 @@
 {
   "name": "authoring",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Skills for authoring Claude Code extensions: skills, plugins, and marketplace entries.",
-  "author": { "name": "Lucas" },
-  "keywords": ["skills", "plugins", "authoring"]
+  "author": {
+    "name": "Lucas"
+  },
+  "keywords": [
+    "skills",
+    "plugins",
+    "authoring"
+  ]
 }
