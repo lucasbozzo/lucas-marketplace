@@ -1,3 +1,4 @@
 {
-  "plugins/authoring": "0.2.0"
+  "plugins/authoring": "0.2.0",
+  "plugins/misc": "0.1.0"
 }

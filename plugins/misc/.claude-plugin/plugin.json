@@ -1,0 +1,7 @@
+{
+  "name": "misc",
+  "version": "0.1.0",
+  "description": "Skills that do not fit a more specific topic, such as project name suggestions.",
+  "author": { "name": "Lucas" },
+  "keywords": ["naming", "panama", "misc"]
+}
