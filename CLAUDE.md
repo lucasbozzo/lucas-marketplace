@@ -16,7 +16,7 @@ Personal Claude Code plugin marketplace. One plugin per topic.
 
 ## Releasing
 Automated by release-please (manifest mode, one release PR per plugin). Hosted installs update only when `plugin.json` `version` changes; release-please makes that bump.
-1. Commit with Conventional Commits (`feat(authoring): ...`, `fix: ...`, `feat!: ...`). commitlint enforces this locally via lefthook; `pr-title.yml` enforces the squash-merge title in CI.
+1. Commit with Conventional Commits (`feat(misc): ...`, `fix: ...`, `feat!: ...`). commitlint enforces this locally via lefthook; `pr-title.yml` enforces the squash-merge title in CI.
 2. Merge to `main`. release-please opens or updates a release PR per changed plugin: bumps `plugins/<name>/.claude-plugin/plugin.json`, updates `plugins/<name>/CHANGELOG.md`.
 3. Merge the release PR. It tags `<name>--v<version>` and creates a GitHub Release.
 4. Consumers run `claude plugin marketplace update`, then `claude plugin update <name>@lucas-marketplace`, or enable per-marketplace auto-update in `/plugin` (off by default for third-party marketplaces).
@@ -26,7 +26,7 @@ Never edit `version` or `.release-please-manifest.json` by hand.
 ## Adding a plugin
 1. `cp -r templates/plugin plugins/<name>` and edit `plugin.json`.
 2. Add an entry to `marketplace.json`.
-3. Add the package to `release-please-config.json` (copy the `plugins/authoring` block) and `.release-please-manifest.json` (`"plugins/<name>": "0.1.0"`).
+3. Add the package to `release-please-config.json` (copy the `plugins/misc` block) and `.release-please-manifest.json` (`"plugins/<name>": "0.1.0"`).
 4. Validate, then test with `claude --plugin-dir plugins/<name>`.
 
 ## Setup
