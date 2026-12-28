@@ -4,19 +4,6 @@
   "include-component-in-tag": true,
   "tag-separator": "--",
   "packages": {
-    "plugins/authoring": {
-      "release-type": "simple",
-      "package-name": "authoring",
-      "component": "authoring",
-      "changelog-path": "CHANGELOG.md",
-      "extra-files": [
-        {
-          "type": "json",
-          "path": ".claude-plugin/plugin.json",
-          "jsonpath": "$.version"
-        }
-      ]
-    },
     "plugins/misc": {
       "release-type": "simple",
       "package-name": "misc",

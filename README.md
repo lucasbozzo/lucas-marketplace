@@ -6,7 +6,6 @@ Personal plugin marketplace for Claude and Claude Code. Plugins are grouped by t
 
 ```bash
 claude plugin marketplace add lucasbozzo/lucas-marketplace   # or a local path
-claude plugin install authoring@lucas-marketplace
 claude plugin install misc@lucas-marketplace
 ```
 
@@ -14,7 +13,6 @@ claude plugin install misc@lucas-marketplace
 
 | Plugin | Description |
 | :- | :- |
-| `authoring` | Skills for authoring Claude Code extensions |
 | `misc` | Other skills. `/misc:project-name` suggests project names with a Panama double meaning |
 
 ## Develop
@@ -22,7 +20,7 @@ claude plugin install misc@lucas-marketplace
 ```bash
 npm install   # commitlint + lefthook git hooks
 claude plugin validate . --strict
-claude --plugin-dir plugins/authoring
+claude --plugin-dir plugins/misc
 ```
 
 See `CLAUDE.md` for conventions and how to add a plugin.

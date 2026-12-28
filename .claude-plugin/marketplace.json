@@ -10,13 +10,6 @@
   },
   "plugins": [
     {
-      "name": "authoring",
-      "source": "./plugins/authoring",
-      "description": "Skills for authoring Claude Code extensions: skills, plugins, and marketplace entries.",
-      "category": "development",
-      "tags": ["skills", "plugins", "authoring"]
-    },
-    {
       "name": "misc",
       "source": "./plugins/misc",
       "description": "Skills that do not fit a more specific topic, such as project name suggestions.",
